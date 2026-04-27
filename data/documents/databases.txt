@@ -1,0 +1,19 @@
+A database is an organized collection of structured information or data, typically stored electronically in a computer system. A database is usually controlled by a database management system (DBMS). Together, the data and the DBMS are referred to as a database system.
+
+Relational databases organize data into tables with rows and columns. Each table represents an entity type, and rows represent individual instances. Tables are related to each other through foreign keys. SQL (Structured Query Language) is the standard language for managing relational databases.
+
+SQL stands for Structured Query Language and is used for managing and manipulating relational databases. It allows users to create, read, update, and delete data (CRUD operations). Major SQL databases include MySQL, PostgreSQL, Oracle, and Microsoft SQL Server.
+
+NoSQL databases provide a mechanism for storage and retrieval of data that is modeled differently from the tabular relations used in relational databases. They are commonly used for large-scale web applications. Types include document stores (MongoDB), key-value stores (Redis), column stores (Cassandra), and graph databases (Neo4j).
+
+MongoDB is a source-available cross-platform document-oriented database program. It uses JSON-like documents with optional schemas. MongoDB is considered a NoSQL database program. It is particularly suited for applications requiring flexibility in data models.
+
+Redis is an open-source, in-memory data structure store, used as a database, cache, message broker, and streaming engine. Redis supports data structures such as strings, hashes, lists, sets, and sorted sets. It is known for extremely fast read and write operations.
+
+PostgreSQL is a powerful, open-source object-relational database system. It is known for its reliability, feature robustness, and performance. PostgreSQL supports advanced data types, full text search, and has strong ACID compliance for transaction safety.
+
+Vector databases are specialized databases designed to store and query high-dimensional vector embeddings. They enable efficient similarity search using algorithms like HNSW and IVF. Examples include Pinecone, Weaviate, Chroma, and FAISS. They are essential for AI applications like semantic search and RAG systems.
+
+FAISS (Facebook AI Similarity Search) is a library developed by Meta for efficient similarity search and clustering of dense vectors. It contains algorithms that search in sets of vectors of any size, up to ones that possibly do not fit in RAM. FAISS supports both CPU and GPU computation.
+
+Database indexing is a data structure technique used to quickly locate and access data in a database. Indexes are used to speed up retrieval of data. However, they come with the trade-off of additional storage space and slower write operations. B-tree and hash indexes are among the most common types.

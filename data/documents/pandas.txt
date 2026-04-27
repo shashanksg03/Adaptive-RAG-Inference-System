@@ -1,0 +1,7 @@
+Pandas is a Python library for data manipulation and analysis. Pandas is built on top of NumPy. The name Pandas comes from Panel Data.
+
+Pandas provides two main data structures: Series for one-dimensional data and DataFrame for two-dimensional tabular data. DataFrames are similar to spreadsheets or SQL tables.
+
+Pandas supports reading and writing data in many formats including CSV, Excel, JSON, SQL databases, and Parquet files. Pandas makes it easy to clean, filter, group, and aggregate data.
+
+Pandas is widely used in data science for exploratory data analysis. Common operations include merging datasets, handling missing values, reshaping data, and time series analysis.

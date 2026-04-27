@@ -1,0 +1,9 @@
+Reinforcement learning is a type of machine learning where an agent learns by interacting with an environment. The agent receives rewards for correct actions and penalties for wrong ones. Reinforcement learning is used in robotics, gaming, and autonomous vehicles.
+
+Transfer learning is a technique where a model trained on one task is reused for a related task. Transfer learning saves time and resources especially when training data is limited. Popular pre-trained models include BERT, GPT, and ResNet.
+
+Generative AI refers to systems that can generate text, images, audio, and other media. These systems learn patterns from training data and produce new content. Examples include large language models and image generation models.
+
+Explainable AI or XAI makes AI results understandable to humans. The goal of XAI is to increase transparency and trust in AI systems especially in healthcare and finance.
+
+Computer vision trains computers to interpret the visual world. Using cameras and deep learning, machines can identify and classify objects. Applications include facial recognition, medical imaging, and self-driving cars.

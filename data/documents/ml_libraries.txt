@@ -1,0 +1,7 @@
+Scikit-learn is a free machine learning library for Python. Scikit-learn provides tools for classification, regression, clustering, and dimensionality reduction. It is built on NumPy and Pandas.
+
+TensorFlow is an open-source machine learning framework developed by Google. TensorFlow is used for building and training deep learning models. TensorFlow supports both CPU and GPU computation.
+
+PyTorch is a machine learning framework developed by Meta AI. PyTorch is known for its dynamic computation graph and pythonic feel. PyTorch is widely used in research and production.
+
+Matplotlib is a plotting library for Python. Matplotlib creates line plots, bar charts, histograms, and scatter plots. Seaborn is built on top of Matplotlib for statistical visualizations.

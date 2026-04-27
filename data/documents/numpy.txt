@@ -1,0 +1,7 @@
+NumPy is the fundamental package for scientific computing in Python. NumPy stands for Numerical Python. NumPy provides support for large multi-dimensional arrays and matrices.
+
+NumPy arrays are faster and more compact than Python lists. The core of NumPy is the ndarray object which encapsulates n-dimensional arrays of homogeneous data types. NumPy uses less memory and is more convenient than regular Python lists.
+
+NumPy provides many mathematical operations such as trigonometric functions, statistical functions, linear algebra routines, and random number generation. NumPy is the foundation for most scientific Python libraries.
+
+NumPy is widely used in data science, machine learning, image processing, and signal processing. Libraries like Pandas, Scikit-learn, and TensorFlow all use NumPy arrays as their primary data format.

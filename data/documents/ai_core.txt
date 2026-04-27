@@ -1,0 +1,7 @@
+Artificial intelligence is the simulation of human intelligence by computer systems. AI includes learning, reasoning, and self-correction. AI is categorized into narrow AI for specific tasks and general AI for any intellectual task.
+
+Machine learning is a subset of AI where systems learn automatically from data without being explicitly programmed. Machine learning focuses on algorithms that improve through experience.
+
+Deep learning is a subfield of machine learning using neural networks with many layers. Deep learning is especially useful for image recognition, natural language processing, and speech recognition.
+
+Natural Language Processing or NLP is the branch of AI dealing with interaction between computers and human language. NLP enables computers to understand, interpret, and generate human language. Applications include translation, sentiment analysis, and chatbots.
